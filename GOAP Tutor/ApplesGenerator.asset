@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0857b2a53377458ebec6c4b1179e3c5a, type: 3}
+  m_Name: ApplesGenerator
+  m_EditorClassIdentifier: CrashKonijn.Goap.Runtime::CrashKonijn.Goap.Runtime.GeneratorScriptable
+  nameSpace: CrashKonijn.Docs.GettingStarted
+  scripts:
+    goals:
+    - <Name>k__BackingField: EatGoal
+      fullName: CrashKonijn.Docs.GettingStarted.EatGoal, Assembly-CSharp, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP Tutor/Goals/EatGoal.cs
+      <Id>k__BackingField: Eat-675dfae0-148b-4b51-9149-1ef5ae78bef5
+    - <Name>k__BackingField: IdleGoal
+      fullName: CrashKonijn.Docs.GettingStarted.IdleGoal, Assembly-CSharp, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP Tutor/Goals/IdleGoal.cs
+      <Id>k__BackingField: Idle-c444ad84-d79c-434a-8d7a-932315056bc3
+    - <Name>k__BackingField: PickupPearGoal
+      fullName: CrashKonijn.Docs.GettingStarted.PickupPearGoal, Assembly-CSharp,
+        Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP Tutor/Goals/PickupPearGoal.cs
+      <Id>k__BackingField: PickupPear-dd749349-dd4d-44fc-be4c-5d6120722378
+    actions:
+    - <Name>k__BackingField: EatAction
+      fullName: CrashKonijn.Docs.GettingStarted.EatAction, Assembly-CSharp, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP Tutor/Actions/EatAction.cs
+      <Id>k__BackingField: Eat-2db05288-fe7a-41b9-93a2-13ffc464ecd4
+    - <Name>k__BackingField: IdleAction
+      fullName: CrashKonijn.Docs.GettingStarted.IdleAction, Assembly-CSharp, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP Tutor/Actions/IdleAction.cs
+      <Id>k__BackingField: Idle-dbf19267-72d3-413d-a1f7-79b0c1702b4f
+    - <Name>k__BackingField: PickupPearAction
+      fullName: CrashKonijn.Docs.GettingStarted.Actions.PickupPearAction, Assembly-CSharp,
+        Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP Tutor/Actions/PickupPearAction.cs
+      <Id>k__BackingField: PickupPear-5a8d119e-4f02-42bb-b8b7-c5281b39aa68
+    worldSensors: []
+    worldKeys:
+    - <Name>k__BackingField: Hunger
+      fullName: CrashKonijn.Docs.GettingStarted.Hunger, Assembly-CSharp, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP Tutor/WorldKeys/Hunger.cs
+      <Id>k__BackingField: Hunger-ea18184f-a21a-4d11-8968-641babdde9ff
+    - <Name>k__BackingField: IsIdle
+      fullName: CrashKonijn.Docs.GettingStarted.IsIdle, Assembly-CSharp, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP Tutor/WorldKeys/IsIdle.cs
+      <Id>k__BackingField: IsIdle-8a9e3f99-95bf-4adc-ab20-8ea57c9476e7
+    - <Name>k__BackingField: PearCount
+      fullName: CrashKonijn.Docs.GettingStarted.PearCount, Assembly-CSharp, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP Tutor/WorldKeys/PearCount.cs
+      <Id>k__BackingField: PearCount-ba9069d1-5136-48b9-9f9f-2564c1effd40
+    targetSensors:
+    - <Name>k__BackingField: IdleTargetSensor
+      fullName: CrashKonijn.Docs.GettingStarted.Sensors.IdleTargetSensor, Assembly-CSharp,
+        Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP Tutor/Sensors/IdleTargetSensor.cs
+      <Id>k__BackingField: IdleTargetSensor-c34e9575-d171-4044-9b83-a91a1c32e214
+    targetKeys:
+    - <Name>k__BackingField: ClosestPear
+      fullName: CrashKonijn.Docs.GettingStarted.ClosestPear, Assembly-CSharp, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP Tutor/TargetKeys/ClosestPear.cs
+      <Id>k__BackingField: ClosestPear-9e3392c7-da51-4737-8d01-d5913cc7cd41
+    - <Name>k__BackingField: IdleTarget
+      fullName: CrashKonijn.Docs.GettingStarted.IdleTarget, Assembly-CSharp, Version=0.0.0.0,
+        Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP Tutor/TargetKeys/IdleTarget.cs
+      <Id>k__BackingField: IdleTarget-69805bf8-9cf4-47f2-9015-464f03cedfd1
+    multiSensors:
+    - <Name>k__BackingField: PearSensor
+      fullName: CrashKonijn.Docs.GettingStarted.Sensors.PearSensor, Assembly-CSharp,
+        Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      <Path>k__BackingField: Assets/GOAP Tutor/Sensors/PearSensor.cs
+      <Id>k__BackingField: PearSensor-d68c875d-29c0-43f3-9d79-054d4cc6505d
