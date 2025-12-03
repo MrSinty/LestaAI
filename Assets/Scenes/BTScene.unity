@@ -1204,12 +1204,39 @@ MonoBehaviour:
   - rid: 2658388302789083558
   - rid: 2658388302789083559
   - rid: 2658388302789083560
+  - rid: 1159744063030165755
+  - rid: 1159744063030165756
+  - rid: 1159744063030165757
   m_OriginalGraph: {fileID: 0}
   m_IsInitialised: 0
   m_IsStarted: 0
   references:
     version: 2
     RefIds:
+    - rid: 1159744063030165755
+      type: {class: 'BlackboardVariable`1[[System.Boolean, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1296139804140752747
+          m_Value1: 3800716759904577048
+        Name: DebugVision
+        m_Value: 1
+    - rid: 1159744063030165756
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 13127119611787113494
+          m_Value1: 7759008115464230186
+        Name: Hight
+        m_Value: 0.5
+    - rid: 1159744063030165757
+      type: {class: 'BlackboardVariable`1[[System.Single, mscorlib]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 2848629440935136209
+          m_Value1: 4516247227945719284
+        Name: LenVision
+        m_Value: 3
     - rid: 2658388302789083558
       type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
       data:
