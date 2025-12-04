@@ -19,7 +19,13 @@ public partial class IsEnemyInSightCondition : Condition
         float rayDistance = Vector3.Distance(Agent.Value.transform.position, Player.Value.transform.position);
         float angle = Math.Abs(Vector3.Angle(Agent.Value.transform.forward, rayDirection));
 
-        if(BehaviorAgent.GetVariable("DebugVision", out BlackboardVariable isDebug) && (bool)isDebug.ObjectValue)
+        bool isDebug = false;
+        if(BehaviorAgent.GetVariable("DebugVision", out BlackboardVariable isDebugValue))
+            isDebug = (bool)isDebugValue.ObjectValue;
+        else
+            Debug.Log("No bool 'DebugVision'");
+
+        if(isDebug)
         {
             Vector3 vectorPos = Agent.Value.transform.position + new Vector3(0, Hight, 0);
 
@@ -36,7 +42,9 @@ public partial class IsEnemyInSightCondition : Condition
 
         if(InSight && BehaviorAgent.GetVariable("IsLastTarget", out BlackboardVariable isLastTarget) && !(bool)isLastTarget.ObjectValue)
         {
-            Debug.Log("Ne Uvidel");
+            if(isDebug)
+                Debug.Log("Not detected");
+
             return false;
         }
 
@@ -44,7 +52,9 @@ public partial class IsEnemyInSightCondition : Condition
 
         if (Physics.Raycast(Agent.Value.transform.position, rayDirection, out hit, rayDistance))
         {
-            Debug.Log("Uvidel");
+            if(isDebug)
+                Debug.Log("Detected");
+
             if(!BehaviorAgent.SetVariableValue("IsLastTarget", true))
                 Debug.Log("No bool 'IsLastTarget'");
             //Debug.DrawRay(Agent.Value.transform.position, rayDirection * rayDistance, Color.yellow);
