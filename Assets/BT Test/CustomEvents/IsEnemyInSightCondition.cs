@@ -11,7 +11,7 @@ public partial class IsEnemyInSightCondition : Condition
     [SerializeReference] public BehaviorGraphAgent BehaviorAgent;
     [SerializeReference] public float Angle;
     [SerializeReference] public float LenVision;
-    [SerializeReference] public float Hight;
+    [SerializeReference] public float Height;
 
     public override bool IsTrue()
     {
@@ -27,7 +27,7 @@ public partial class IsEnemyInSightCondition : Condition
 
         if(isDebug)
         {
-            Vector3 vectorPos = Agent.Value.transform.position + new Vector3(0, Hight, 0);
+            Vector3 vectorPos = Agent.Value.transform.position + new Vector3(0, Height, 0);
 
             if(angle <= Angle && rayDistance <= LenVision)
                 Debug.DrawRay(vectorPos, rayDirection * rayDistance, Color.red);
@@ -40,10 +40,10 @@ public partial class IsEnemyInSightCondition : Condition
 
         bool InSight = rayDistance > LenVision || angle > Angle;
 
-        if(InSight && BehaviorAgent.GetVariable("IsLastTarget", out BlackboardVariable isLastTarget) && !(bool)isLastTarget.ObjectValue)
+        if(InSight)
         {
-            if(isDebug)
-                Debug.Log("Not detected");
+            // if(isDebug)
+            //     Debug.Log("Not detected");
 
             return false;
         }
@@ -52,11 +52,12 @@ public partial class IsEnemyInSightCondition : Condition
 
         if (Physics.Raycast(Agent.Value.transform.position, rayDirection, out hit, rayDistance))
         {
-            if(isDebug)
-                Debug.Log("Detected");
+            // if(isDebug)
+            //     Debug.Log("Detected");
 
             if(!BehaviorAgent.SetVariableValue("IsLastTarget", true))
                 Debug.Log("No bool 'IsLastTarget'");
+
             //Debug.DrawRay(Agent.Value.transform.position, rayDirection * rayDistance, Color.yellow);
             // Debug.Log($"Player is in sight of {Agent.Value.name}");
             return true;
@@ -79,8 +80,8 @@ public partial class IsEnemyInSightCondition : Condition
         if(BehaviorAgent.GetVariable("LenVision", out BlackboardVariable len))
             LenVision = (float)len.ObjectValue;   
 
-        if(BehaviorAgent.GetVariable("Hight", out BlackboardVariable hight))
-            Hight = (float)hight.ObjectValue;    
+        if(BehaviorAgent.GetVariable("Height", out BlackboardVariable hight))
+            Height = (float)hight.ObjectValue;    
     }
 
     public override void OnEnd()

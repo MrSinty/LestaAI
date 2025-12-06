@@ -195,7 +195,7 @@ MonoBehaviour:
   - rid: 3231818175764234470
   - rid: 2658388260451516479
   - rid: 2658388260451516599
-  m_VersionTimestamp: 639003899138246065
+  m_VersionTimestamp: 639006418440872416
   m_SerializedVersion: 1
   m_DebugInfo: {fileID: 5863851086251116360}
   m_RuntimeGraph: {fileID: 1036578530078256339}
@@ -2379,7 +2379,7 @@ MonoBehaviour:
     - rid: 3231818174994317637
       type: {class: CompositeNodeModel, ns: Unity.Behavior, asm: Unity.Behavior.Authoring}
       data:
-        Position: {x: -1582.2128, y: 229.44116}
+        Position: {x: -1578.0343, y: 229.44116}
         ID:
           m_Value0: 11212366646604282810
           m_Value1: 10513691239110979410
@@ -7119,7 +7119,7 @@ MonoBehaviour:
           rid: 3231818040208523455
         m_EndedNodes:
           rid: 3231818040208523456
-        m_VersionTimestamp: 639003899138246065
+        m_VersionTimestamp: 639006418440872416
     - rid: 3231818040208523453
       type: {class: BlackboardReference, ns: Unity.Behavior, asm: Unity.Behavior}
       data:
